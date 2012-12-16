@@ -16,5 +16,5 @@ Included in this library is a Play webapp for debugging, through simulation or f
 ## Possible Usage
 The webapp acts as a server/broker for GPS updates and model results as well, so it can be easily adapted for some standard use cases.  For example, [Cebu traffic monitoring](http://cebutraffic.org:9000/)  by way of live cell phone GPS data. 
 
-### Important
+### **Notice**
 The code is currently in an incredibly alpha state.
