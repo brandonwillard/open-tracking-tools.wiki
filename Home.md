@@ -1,6 +1,6 @@
 # Introduction
 
-Tracking-tools is a set of tools for tracking GPS data for objects that travel the area of a graph (currently OpenTripPlanner graphs based on OpenStreetMap data).  The motion of the object is modeled by a dynamic linear model (e.g. a Kalman filter) under a two state switching regime, where one state models movement on the graph and the other off of it.  The states are estimated sequentially with a particle filter.  
+Tracking-tools is a set of tools for tracking objects, through GPS, that travel the area of a graph (currently OpenTripPlanner graphs based on OpenStreetMap data).  The motion of the object is modeled by a dynamic linear model (e.g. a Kalman filter) under a two state switching regime, where one state models movement on the graph and the other off of it.  The states are estimated sequentially with a particle filter.  
 
 Most importantly, this library contains an implementation of a particle-learning filter, which allows for efficient on-line state and state-parameter estimation.  On-road and off-road state transitions are estimated in one version and observation and state-transition covariances are included in another. 
 
