@@ -19,8 +19,13 @@ Included in this library is a Play webapp for debugging, through simulation or f
 The webapp acts as a server/broker for GPS updates and model results as well, so it can be easily adapted for some standard use cases.  For example, [Cebu traffic monitoring](http://cebutraffic.org:9000/)  by way of live cell phone GPS data. 
 
 ## Current and Future Development
-Changes are being made to better generalize the current implementations and to allow for distributional assumptions across more objects.  
-One change in progress involves the road-transition probabilities; ultimately each particle will be able to track an entire graph state, so that, for example, road-to-road transition probabilities can be learned online.  Such estimates could be provided to route-planning algorithms for producing real-time best paths (e.g. over the past hour some paths have been systematically favored/dis-favored, so plan accordingly).
+* Changes are being made to better generalize the current implementations and to allow for distributional assumptions across more objects.
+  
+* Ultimately each particle will be able to track an entire graph state, so that, for example, road-to-road transition probabilities can be learned online.  Such estimates could be provided to route-planning algorithms for producing real-time best paths (e.g. over the past hour some paths have been systematically favored/dis-favored, so plan accordingly).
 
+* More motion models.  The current models are 2D constant-velocity models.  Non-constant velocity and acceleration models are next.
+
+* Implementations of more stateful parameters.  States on velocity parameters allow for classes such as walking, driving, biking, etc.
+ 
 ### **Notice**
 The code is currently in an incredibly alpha state.
