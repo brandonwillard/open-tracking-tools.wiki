@@ -1,3 +1,5 @@
+Install Mercurial using brew or whatever.
+
 hg clone http://www.cognitivefoundry.org/mercurial/Foundry/
 
 cd Foundry/
