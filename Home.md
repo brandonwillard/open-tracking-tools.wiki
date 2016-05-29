@@ -13,7 +13,7 @@ Simply put, this means that one can start with some simple initial assumptions o
 The classes are designed to reflect the specification of Bayesian models (i.e. in terms of distributions and their priors) and are intended to be customizable, such that re-specification of underlying distributions is straight-forward.
 
 ## Interface
-Included in the library is a Play webapp for debugging, through simulation or file uploads.  It provides a graphical view (using Leaflet) of the loaded graph with the observations and filtered/estimated results superimposed.  In this view, and with debugging turned on, you can also observe the particle history for each observation, which includes the path's traveled and much internal state information.
+Included in the library is a Play webapp for debugging--via simulation and file uploads.  It provides a graphical view (using Leaflet) of the loaded graph with the observations and filtered/estimated results superimposed.  In this view, and with debugging turned on, you can also observe the particle history for each observation, which includes the path's traveled and much internal state information.
 
 [[tracking-tools-debug-screenshot.png]]
 
