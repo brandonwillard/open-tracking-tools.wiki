@@ -5,7 +5,7 @@ Tracking-tools is a set of tools for tracking objects, through GPS, that travel 
 The working paper for the model behind this code is here: http://arxiv.org/abs/1303.1883
 
 ## Estimation
-Most importantly, this library contains an implementation of a particle-learning filter, which allows for efficient on-line state and state-parameter estimation.  On-road and off-road state transitions are estimated in one version and observation and state-transition covariances are included in another.
+This library contains an implementation of a particle-learning filter, which allows for efficient on-line state and state-parameter estimation.  On-road and off-road state transitions are estimated in one version and observation and state-transition covariances are included in another.
 
 Simply put, this means that one can start with some simple initial assumptions on things like the error of GPS, the error on a street-snapped location and its initial velocity, and the probabilities of going on-road or off-road at any point, then those values are learned/adjusted real-time.    
 
